@@ -6,7 +6,7 @@ I created a website for a carnival, using different boxes for easy navigation fo
 ## AI use
 Copilot Chat in Agent mode.
 Command 1: 
-Go ahead with that plan. The build will be for a carnival, advertising the various attractions to the families interested in it. These are the assignment requirements:
+The build will be for a carnival, advertising the various attractions to the families interested in it. These are the assignment requirements:
 Make a new page laid out with Flexbox: the title and nav on one line, then a row of featured cards that wraps when there isn’t room, each one jumping to its own section further down the page.
 The Nov 4 kit update is committed: your repo has .course-kit-version and the /update-kit skill.
 sparks/s06-flexbox/ has its own index.html and CSS file, and it’s a new page, not a copy of an earlier Spark.
