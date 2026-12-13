@@ -1,7 +1,7 @@
 # NOTES — <assignment name>
 
 ## Intent
-I created a website for the most popular destinations for an Arizona airport.
+I created a website for the most popular destinations for an Arizona airport, designed for travelers to use as a reference
 
 ## AI use
 Copilot in Agent mode
@@ -15,7 +15,7 @@ I believe I ended up keeping almost everything that the agent produced, as it di
 
 ## Dig deeper
 (https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)
-I decided to give myself a quick refresher on Flexbox, as I finished this project late and didn't remember everything from before.
+I decided to give myself a quick refresher on Flexbox, as I finished this project late and didn't remember everything from before. I now feel like I understand it again
 
 ## Open questions
 I also don't understand why my agent on this device doesn't recognize the /check command...
