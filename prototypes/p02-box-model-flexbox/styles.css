@@ -1,0 +1,166 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --space-small: 0.5rem;
+  --space-medium: 1rem;
+  --space-large: 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  color: #20343a;
+  background: #f2f6f4;
+}
+
+body {
+  margin: 0;
+}
+
+.page-shell {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: var(--space-medium);
+}
+
+.site-header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-large);
+  padding: var(--space-large);
+  border-bottom: 0.25rem solid #b65b38;
+  background: #ffffff;
+}
+
+.site-heading {
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-small);
+  color: #70432f;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.site-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--space-small);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #14566a;
+  text-underline-offset: 0.2em;
+}
+
+.site-nav a,
+.destination-link {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: var(--space-small) var(--space-medium);
+  border-radius: 0.25rem;
+  color: #ffffff;
+  background: #14566a;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.site-nav a {
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.destination-link:hover {
+  background: #103f50;
+}
+
+a:focus-visible {
+  outline: 0.2rem solid #a34425;
+  outline-offset: 0.2rem;
+}
+
+main {
+  padding: var(--space-large) 0;
+}
+
+.intro {
+  max-width: 68ch;
+}
+
+.intro h2,
+.destinations h2 {
+  margin: 0 0 var(--space-small);
+}
+
+.intro p {
+  margin: 0;
+}
+
+.destinations {
+  margin-top: var(--space-large);
+}
+
+.destination-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: var(--space-large);
+}
+
+.destination-card {
+  display: flex;
+  flex: 1 1 18rem;
+  flex-direction: column;
+  min-width: 0;
+  gap: var(--space-medium);
+  padding: var(--space-large);
+  border: 1px solid #9aadb1;
+  border-top: 0.25rem solid #24566a;
+  background: #ffffff;
+}
+
+.destination-card h3,
+.destination-card p {
+  margin: 0;
+}
+
+.destination-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.site-footer {
+  padding: var(--space-medium);
+  border-top: 1px solid #71858a;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
