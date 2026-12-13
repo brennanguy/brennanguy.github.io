@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>s09-forms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <p class="eyebrow">An evening invitation</p>
+      <h1>Mahan's Afterparty Extrordinaire</h1>
+      <p>Let us know if you can join us and what we can prepare for you.</p>
+      <nav aria-label="Main">
+        <a href="../../index.html">DIGHT 250 Home</a>
+      </nav>
+    </header>
+
+    <main class="content-panel">
+      <h2>RSVP</h2>
+      <p>Share your response below. The required contact details help the host follow up about the event.</p>
+
+      <form action="thanks.html" method="get">
+        <fieldset>
+          <legend>How can we contact you?</legend>
+          <div class="form-field">
+            <label for="guest-name">Your name</label>
+            <input id="guest-name" name="guest-name" type="text" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="guest-email">Email address</label>
+            <input id="guest-email" name="guest-email" type="email" autocomplete="email" aria-describedby="email-hint" required>
+            <p class="field-hint" id="email-hint"><span class="error-intro">Check this: </span>Enter a valid email address so we can send event updates.</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Will you attend the party?</legend>
+          <div class="choice-list">
+            <label for="attendance-yes">
+              <input id="attendance-yes" name="attendance" type="radio" value="yes" required>
+              Yes, I’ll attend
+            </label>
+            <label for="attendance-no">
+              <input id="attendance-no" name="attendance" type="radio" value="no" required>
+              No, I can’t attend
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Which dietary needs should we plan for?</legend>
+          <p class="field-hint">Select all that apply. Leave these unchecked if you have no dietary needs to share.</p>
+          <div class="choice-list">
+            <label for="diet-vegetarian">
+              <input id="diet-vegetarian" name="dietary-needs" type="checkbox" value="vegetarian">
+              Vegetarian
+            </label>
+            <label for="diet-vegan">
+              <input id="diet-vegan" name="dietary-needs" type="checkbox" value="vegan">
+              Vegan
+            </label>
+            <label for="diet-gluten-free">
+              <input id="diet-gluten-free" name="dietary-needs" type="checkbox" value="gluten-free">
+              Gluten-free
+            </label>
+            <label for="diet-dairy-free">
+              <input id="diet-dairy-free" name="dietary-needs" type="checkbox" value="dairy-free">
+              Dairy-free
+            </label>
+          </div>
+        </fieldset>
+
+        <button type="submit">Send RSVP</button>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>Thanks for taking a moment to respond.</p>
+    </footer>
+  </div>
+</body>
+</html>
