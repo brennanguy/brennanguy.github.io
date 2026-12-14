@@ -19,7 +19,8 @@ Command 2: Alright, using the info and my intent, propose a plan, being sure to 
 I kept much of what the Agent made, as a lot of it worked as I wanted. I did end up changing a good amount of the text, though, as it was odd and/or clunky.
 
 ## Dig deeper
-One thing I looked up (MDN link) and what I learned.
+https://developer.mozilla.org/en-US/docs/Web/CSS/:user-invalid
+I didn't feel I got a good understanding of how this worked in class (especially now that it's been a bit), but I now understand better what it does and the difference between it and :invalid.
 
 ## Open questions
-What I still don't fully understand.
+I still struggle to remember when get is or isn't used and for what.

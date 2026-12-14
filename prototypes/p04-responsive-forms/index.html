@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>p04-responsive-forms</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <p class="eyebrow">A private invitation</p>
+      <h1>Join Us</h1>
+      <p>You know what we want. Tell us a little about yourself to request an invitation.</p>
+      <nav aria-label="Main">
+        <a href="../../index.html">DIGHT 250 Home</a>
+      </nav>
+    </header>
+
+    <main class="application-layout">
+      <section class="form-panel" aria-labelledby="application-heading">
+        <h2 id="application-heading">Request an invitation</h2>
+        <p>Share only what you are comfortable sharing. This demonstration does not save responses.</p>
+
+        <form action="thanks.html" method="get">
+          <div class="form-field">
+            <label for="applicant-name">Name (required)</label>
+            <input id="applicant-name" name="applicant-name" type="text" autocomplete="name" enterkeyhint="next" aria-describedby="name-hint" required>
+            <p class="field-hint" id="name-hint"><span class="error-intro">Check this: </span>Enter the name you go by.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="applicant-email">Email address (required)</label>
+            <input id="applicant-email" name="applicant-email" type="email" autocomplete="email" enterkeyhint="next" aria-describedby="email-hint" required>
+            <p class="field-hint" id="email-hint"><span class="error-intro">Check this: </span>Enter a valid email address.</p>
+          </div>
+
+          <div class="form-field">
+            <label for="applicant-phone">Phone number (optional)</label>
+            <input id="applicant-phone" name="applicant-phone" type="tel" autocomplete="tel" inputmode="tel" enterkeyhint="next" aria-describedby="phone-hint">
+            <p class="field-hint" id="phone-hint"><span class="error-intro">Check this: </span>Include a phone number only if you would like us to call or text.</p>
+          </div>
+
+          <fieldset>
+            <legend>How may we contact you?</legend>
+            <div class="choice-list">
+              <label for="contact-email">
+                <input id="contact-email" name="contact-method" type="radio" value="email">
+                Email
+              </label>
+              <label for="contact-phone">
+                <input id="contact-phone" name="contact-method" type="radio" value="phone">
+                Phone
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Which subjects interest you?</legend>
+            <div class="choice-list">
+              <label for="interest-maps">
+                <input id="interest-maps" name="interests" type="checkbox" value="maps">
+                Excavation
+              </label>
+              <label for="interest-stories">
+                <input id="interest-stories" name="interests" type="checkbox" value="stories">
+                Recruitment
+              </label>
+              <label for="interest-objects">
+                <input id="interest-objects" name="interests" type="checkbox" value="objects">
+                Special Missions
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="reason">Why would you like to join? (required)</label>
+            <textarea id="reason" name="reason" rows="5" enterkeyhint="done" aria-describedby="reason-hint" required></textarea>
+            <p class="field-hint" id="reason-hint"><span class="error-intro">Check this: </span>A sentence or two is enough.</p>
+          </div>
+
+          <button type="submit">Send my request</button>
+        </form>
+      </section>
+
+      <aside class="next-panel" aria-labelledby="next-heading">
+        <h2 id="next-heading">What happens next?</h2>
+        <p>If your request is approved, you will be contacted using your preferred method.</p>
+        <p>For your sake, you should say your farewells. You will not get another chance should you be rejected or choose to cause us trouble.</p>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <p>A practice project about responsive forms.</p>
+    </footer>
+  </div>
+</body>
+</html>
