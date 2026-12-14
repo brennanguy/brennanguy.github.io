@@ -1,0 +1,175 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --page-bg: #f5f2ea;
+  --surface: #ffffff;
+  --text: #252235;
+  --muted: #4f4a5e;
+  --accent: #4c2b69;
+  --border: #655c70;
+  --focus: #a3431e;
+  --done-bg: #eae5f0;
+
+  --space-0: 0;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+
+  --content-max: 54rem;
+  --border-width: 0.0625rem;
+  --done-border-width: 0.3rem;
+  --focus-width: 0.2rem;
+  --control-size: 1.25rem;
+  --corner-radius: 0.5rem;
+  --font-title: clamp(2rem, 5vw, 3rem);
+  --font-small: 0.9rem;
+  --eyebrow-letter-spacing: 0.05em;
+  --line-height-body: 1.55;
+  --line-height-title: 1.15;
+
+  line-height: var(--line-height-body);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #15131a;
+    --surface: #211d29;
+    --text: #f4f0fa;
+    --muted: #c8c0d4;
+    --accent: #d4b8ff;
+    --border: #938aa0;
+    --focus: #ffd17a;
+    --done-bg: #302a3a;
+  }
+}
+
+body {
+  margin: var(--space-0);
+  color: var(--text);
+  background: var(--page-bg);
+}
+
+.page-shell {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding: var(--space-m);
+}
+
+h1,
+h2,
+p {
+  margin: var(--space-0);
+}
+
+.site-header {
+  display: grid;
+  gap: var(--space-s);
+  padding: var(--space-l);
+  border-block-end: var(--border-width) solid var(--border);
+  background: var(--surface);
+}
+
+.eyebrow {
+  color: var(--muted);
+  font-size: var(--font-small);
+  font-weight: 700;
+  letter-spacing: var(--eyebrow-letter-spacing);
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: var(--font-title);
+  line-height: var(--line-height-title);
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: var(--space-s);
+}
+
+a:focus-visible,
+input:focus-visible {
+  outline: var(--focus-width) solid var(--focus);
+  outline-offset: var(--space-s);
+}
+
+main {
+  margin-block-start: var(--space-l);
+}
+
+.checklist-panel {
+  padding: var(--space-l);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--corner-radius);
+  background: var(--surface);
+}
+
+.checklist-panel h2 {
+  margin-block-end: var(--space-s);
+}
+
+.checklist {
+  display: grid;
+  gap: var(--space-s);
+  margin: var(--space-l) var(--space-0) var(--space-0);
+  padding: var(--space-0);
+  list-style: none;
+}
+
+.checklist-item {
+  display: grid;
+  grid-template-columns: var(--control-size) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-m);
+  padding: var(--space-m);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--corner-radius);
+  background: var(--surface);
+}
+
+.checklist-item input {
+  width: var(--control-size);
+  height: var(--control-size);
+  margin: var(--space-0);
+  accent-color: var(--accent);
+}
+
+.item-label {
+  display: grid;
+  gap: var(--space-s);
+  cursor: pointer;
+}
+
+.item-title {
+  font-weight: 700;
+}
+
+.item-detail {
+  color: var(--muted);
+  font-size: var(--font-small);
+}
+
+.checklist-item:has(input:checked) {
+  border-inline-start: var(--done-border-width) solid var(--accent);
+  background: var(--done-bg);
+}
+
+.checklist-item:has(input:checked) .item-title {
+  text-decoration: line-through;
+}
+
+.site-footer {
+  margin-block-start: var(--space-l);
+  padding-block-start: var(--space-m);
+  border-block-start: var(--border-width) solid var(--border);
+  color: var(--muted);
+  font-size: var(--font-small);
+}

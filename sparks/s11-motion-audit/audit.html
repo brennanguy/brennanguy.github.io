@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion Audit</title>
+  <link rel="stylesheet" href="audit.css">
+</head>
+<body>
+  <header>
+    <h1>Motion Audit</h1>
+    <p>Use this table to record what you test and what you decide to fix.</p>
+    <nav aria-label="Main">
+      <a href="index.html">Return to the S11 page</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Audit record</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-labelledby="audit-caption">
+      <table>
+        <caption id="audit-caption">Motion audit findings</caption>
+        <thead>
+          <tr>
+            <th scope="col">Check</th>
+            <th scope="col">How I ran it</th>
+            <th scope="col">What I found</th>
+            <th scope="col">Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Banner animation</td>
+            <td>Inspected the <code>.banner</code> rule and confirmed the animation finishes.</td>
+            <td>The bounce was set to repeat indefinitely.</td>
+            <td>Limited the animation to one iteration.</td>
+          </tr>
+          <tr>
+            <td>Horizontal page overflow</td>
+            <td>Checked the page at 320px, then focused the schedule region and pressed the right arrow.</td>
+            <td>The 860px schedule table widened the document beyond the viewport.</td>
+            <td>Put the table in a named, keyboard-scrollable region.</td>
+          </tr>
+          <tr>
+            <td>Keyboard focus visibility</td>
+            <td>Used Tab to focus the page links and inspected their focus style.</td>
+            <td>The focus rule removed outlines, leaving keyboard focus invisible.</td>
+            <td>Added a contrasting <code>:focus-visible</code> outline for links and buttons.</td>
+          </tr>
+          <tr>
+            <td>Notice content at narrow widths</td>
+            <td>Checked the notice at 320px and compared its content height with its box.</td>
+            <td>Fixed height and hidden overflow clipped the notice text.</td>
+            <td>Kept the 9rem minimum height and allowed the notice to grow.</td>
+          </tr>
+          <tr>
+            <td>Muted text contrast</td>
+            <td>Compared <code>.small</code> text against the page and card backgrounds.</td>
+            <td><code>#a8a8a8</code> measured 2.16:1 on <code>#f4f4f4</code> and 2.38:1 on white.</td>
+            <td>Changed it to <code>#555</code>, measuring 6.78:1 and 7.46:1 on those backgrounds.</td>
+          </tr>
+          <tr>
+            <td>Schedule table semantics</td>
+            <td>Inspected the schedule caption and column-header markup.</td>
+            <td>The table had no caption or header cells.</td>
+            <td>Added a caption, a table head, and scoped column headers.</td>
+          </tr>
+          <tr>
+            <td>Image alternative text</td>
+            <td>Inspected the park illustration's accessible text.</td>
+            <td>The image had no <code>alt</code> attribute.</td>
+            <td>Added a concise description of the illustration.</td>
+          </tr>
+          <tr>
+            <td>Sign-up action</td>
+            <td>Checked the sign-up link's destination and keyboard behavior.</td>
+            <td>The anchor had no destination and did not provide an action.</td>
+            <td>Linked it to a pre-addressed sign-up email.</td>
+          </tr>
+          <tr>
+            <td>Reduced-motion preference</td>
+            <td>Emulated reduced motion and checked the banner and card hover.</td>
+            <td>The banner and cards still moved for users preferring less motion.</td>
+            <td>Disabled the banner animation, card transition, and hover movement.</td>
+          </tr>
+          <tr>
+            <td>Heading order</td>
+            <td>Reviewed the page's heading levels from top to bottom.</td>
+            <td>The spot-card headings jumped from level 2 to level 4.</td>
+            <td>Changed those headings to level 3.</td>
+          </tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>S11 · Motion Audit</p>
+  </footer>
+</body>
+</html>

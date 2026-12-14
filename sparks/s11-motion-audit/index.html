@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturday Cleanup · Riverside Volunteers</title>
+<!--
+  Seeded page for 250 S11 (Motion and an audit). Synced to the course site at
+  /sandbox/250-s12/ by the site's `npm run sync`. Students download it as their index.html.
+  Its problems are planted on purpose; the list is in instructor-notes/week-7-250.md, not
+  here, because students read this file. Don't fix them in this copy. No JavaScript.
+-->
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font: 1.0625rem/1.5 system-ui, sans-serif;
+    color: #1d1d1d;
+    background: #f4f4f4;
+  }
+
+  header, main, footer {
+    max-width: 52rem;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 0.2rem solid #a3431e;
+    outline-offset: 0.2rem;
+  }
+
+  .banner {
+    margin: 1rem 0;
+    padding: 1rem 1.25rem;
+    border-radius: 0.75rem;
+    background: #1f6f4a;
+    color: #fff;
+    font-weight: 700;
+    animation: bounce 1s ease-in-out 1;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-0.6rem); }
+  }
+
+  .notice {
+    min-height: 9rem;
+    padding: 0.75rem 1rem;
+    border-left: 0.4rem solid #1f6f4a;
+    background: #fff;
+  }
+
+  .small {
+    color: #555;
+    font-size: 0.9rem;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+  }
+
+  .card {
+    display: block;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: #fff;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .card:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 0.25);
+  }
+
+  .card h3 {
+    margin: 0 0 0.25rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .banner {
+      animation: none;
+    }
+
+    .card {
+      transition: none;
+    }
+
+    .card:hover {
+      transform: none;
+    }
+  }
+
+  .button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    background: #1f6f4a;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .schedule-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .schedule-scroll:focus-visible {
+    outline: 0.2rem solid #a3431e;
+    outline-offset: 0.2rem;
+  }
+
+  .schedule {
+    width: 860px;
+    border-collapse: collapse;
+    background: #fff;
+  }
+
+  .schedule caption {
+    padding: 0.5rem 0.75rem;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .schedule th,
+  .schedule td {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ccc;
+  }
+
+  .schedule th {
+    font-weight: 700;
+    background: #e6efe9;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Saturday Cleanup at Riverside Park</h1>
+  <p class="small">Riverside Volunteers · every second Saturday · all ages welcome</p>
+  <p><a href="audit.html">Open the motion audit table</a></p>
+</header>
+
+<main>
+  <p class="banner">Next cleanup: Saturday, 9:00 am. Bring a water bottle!</p>
+
+  <div class="notice">
+    <p>Gloves, bags, and grabbers are provided. Meet at the north pavilion by the playground. If it's raining hard at 7:00 am, we'll move to the following Saturday and post the change here and on the library notice board.</p>
+  </div>
+
+  <img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20800%20300'%3E%3Crect%20width='800'%20height='300'%20fill='%23cfe6d7'/%3E%3Cpath%20d='M0%20220%20Q200%20160%20400%20220%20T800%20220%20V300%20H0Z'%20fill='%234a90b8'/%3E%3Ccircle%20cx='120'%20cy='140'%20r='50'%20fill='%231f6f4a'/%3E%3Ccircle%20cx='620'%20cy='120'%20r='70'%20fill='%231f6f4a'/%3E%3C/svg%3E" width="800" height="300" alt="Illustration of the river and trees at the park.">
+
+  <h2>Pick a spot</h2>
+  <div class="cards">
+    <a class="card" href="#riverbank">
+      <h3>The riverbank</h3>
+      <p class="small">Litter caught in the reeds. Waders provided for adults.</p>
+    </a>
+    <a class="card" href="#playground">
+      <h3>The playground</h3>
+      <p class="small">Good for families: sweep, pick up, wipe the benches.</p>
+    </a>
+    <a class="card" href="#trail">
+      <h3>The trail</h3>
+      <p class="small">A two-mile loop. Bring sturdy shoes.</p>
+    </a>
+  </div>
+
+  <h2 id="schedule">The morning</h2>
+  <div class="schedule-scroll" tabindex="0" role="region" aria-label="The morning schedule, scroll horizontally">
+    <table class="schedule">
+      <caption>Saturday cleanup schedule</caption>
+      <thead>
+        <tr><th scope="col">Time</th><th scope="col">What happens</th><th scope="col">Where</th><th scope="col">Who leads</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>9:00 am</td><td>Welcome, safety talk, and gear</td><td>North pavilion</td><td>Rosa</td></tr>
+        <tr><td>9:20 am</td><td>Teams head to their spots</td><td>Riverbank, playground, trail</td><td>Team leads</td></tr>
+        <tr><td>11:00 am</td><td>Weigh the bags and recycle what we can</td><td>North pavilion</td><td>Jamal</td></tr>
+        <tr><td>11:30 am</td><td>Snacks and thank-yous</td><td>North pavilion</td><td>Everyone</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="riverbank">The riverbank</h2>
+  <p>Most of what we pick up here washes down from upstream. Stay on the gravel; the mud near the reeds is deeper than it looks.</p>
+
+  <h2 id="playground">The playground</h2>
+  <p>Children under 12 work here with a grown-up. We'll have smaller grabbers and gloves.</p>
+
+  <h2 id="trail">The trail</h2>
+  <p>Teams of three. Each team takes a stretch of the loop and a bag for recycling.</p>
+
+  <h2>Join us</h2>
+  <p>Signing up helps us bring enough gear and snacks.</p>
+  <p><a class="button" href="mailto:riverside.volunteers@example.org?subject=Saturday%20Cleanup%20Sign-up">Sign up</a></p>
+  <p>Questions about accessibility or parking? <a href="#contact">Click here</a>.</p>
+</main>
+
+<footer id="contact">
+  <p class="small">Riverside Volunteers · riverside.volunteers@example.org</p>
+</footer>
+
+</body>
+</html>
